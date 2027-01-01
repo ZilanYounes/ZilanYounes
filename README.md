@@ -1,16 +1,35 @@
-## Hi there 👋
+# Zilan Younes
 
-<!--
-**ZilanYounes/ZilanYounes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering and Materials Science undergraduate
+at the Cyprus University of Technology, with research interests
+in quantitative finance, applied mathematics and computational modelling.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Quantitative research and market microstructure
+- Stochastic optimisation and statistical inference
+- Numerical methods and inverse problems
+- Computational modelling and decision-making
+
+## Selected Research Projects
+
+### [Predictive Information and Executed Value under Fill-Model Uncertainty](https://github.com/ZilanYounes/predictive-market-making-research)
+
+Empirical market microstructure research examining directional
+predictability, execution-model uncertainty, matched exposure
+and passive quoting across cryptocurrency and equity markets.
+
+### Inverse Problems and Optimal Decision-Making
+
+Computational research investigating parameter estimation,
+numerical optimisation and decision-making under uncertainty.
+
+### Experimental Sensor Characterisation and Statistical Modelling
+
+Experimental calibration, regression diagnostics,
+measurement uncertainty and numerical verification.
+
+## Technical Interests
+
+Python · Numerical Optimisation · Probability and Statistics ·
+Applied Mathematics · Scientific Computing · LaTeX
