@@ -19,12 +19,12 @@ Empirical market microstructure research examining directional
 predictability, execution-model uncertainty, matched exposure
 and passive quoting across cryptocurrency and equity markets.
 
-### Inverse Problems and Optimal Decision-Making
+### [Inverse Problems and Optimal Decision-Making](https://github.com/ZilanYounes/inverse-problems-optimal-decision-making)
 
 Computational research investigating parameter estimation,
 numerical optimisation and decision-making under uncertainty.
 
-### Experimental Sensor Characterisation and Statistical Modelling
+### [Experimental Sensor Characterisation and Statistical Modelling](https://github.com/ZilanYounes/experimental-sensor-calibration)
 
 Experimental calibration, regression diagnostics,
 measurement uncertainty and numerical verification.
